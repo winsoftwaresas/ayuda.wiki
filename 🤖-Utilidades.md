@@ -1,1 +1,1 @@
-Imagen
+El centro de ayuda tiene la posibilidad de aumentar su funcionalidad mediante utilidades la **Creación de PDFs** y el mejoramiento del **Estilo de las Imágenes**.

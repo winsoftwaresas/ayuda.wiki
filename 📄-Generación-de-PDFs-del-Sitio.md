@@ -71,11 +71,12 @@ De igual manera, se crea un archivo final con todo el contenido del manual en el
 
 Estructura de Directorios Resultante
 Después de la ejecución exitosa del script, la estructura de directorios pdf se verá similar a esto:
-
+```
 pdf/
 └── vX.X/
     ├── archivo1.html.pdf
     ├── archivo2.html.pdf
     ├── ...
     └── AM - vX.X.pdf (Este es el PDF unificado de todo el manual)
+```
 Donde vX.X representa la versión actual del sitio obtenida de _config.yml.

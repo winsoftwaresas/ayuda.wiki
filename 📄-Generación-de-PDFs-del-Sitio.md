@@ -6,7 +6,7 @@ Este script automatiza la creación de documentos PDF a partir del contenido pub
 * `Puppeteer`: Este script utiliza Puppeteer, una biblioteca de Node.js que proporciona una API de alto nivel para controlar Chrome o Chromium a través del protocolo DevTools.
 * `js-yaml` y `fs-extra`: Estas dependencias se utilizan para leer archivos de configuración YAML y para operaciones de sistema de archivos extendidas.
 
-## Funcionalidad del Script  
+## 🤖 Funcionalidad del Script  
 
 El script `generate-pdfs.js` realiza las siguientes tareas:
 
@@ -33,7 +33,7 @@ Después de generar todos los PDFs individuales, utiliza la biblioteca pdf-lib p
 
 4. Organiza los archivos: Mueve todos los PDFs individuales de la carpeta temporal (`pdf_tmp/vX.X`) a la carpeta final (`pdf/vX.X`), manteniendo los PDFs organizados por versión del sitio.
 
-## Cómo y Cuándo Ejecutar el Script  
+## 🚀 Cómo y Cuándo Ejecutar el Script  
 
 Para generar los PDFs del sitio, sigue los siguientes pasos:
 
@@ -74,7 +74,7 @@ Una vez completado, verifica los archivos generados en el directorio `pdf/`.
 
 De igual manera, se crea un archivo final con todo el contenido del manual en el directorio `pdf/AM - v[#].pdf`. Este archivo lo puedes compartir con los usuarios, ya que contiene todo el sitio consolidado en un único PDF.
 
-## Estructura de Directorios Resultante
+## 🗂️ Estructura de Directorios Resultante
 Después de la ejecución exitosa del script, la estructura de directorios pdf se verá similar a esto:
 ```
 pdf/
